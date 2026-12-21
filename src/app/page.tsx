@@ -47,7 +47,7 @@ export default function Home() {
         <p className="mt-7 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">
           Events, weddings, property, cars, food, concerts and sports. Photos on the day, or edited within 24 hours.
         </p>
-        <div className="mt-9 flex flex-wrap gap-3">
+        <div className="actions mt-8 md:mt-9">
           <WhatsAppLink className="btn btn-light">Check my date on WhatsApp</WhatsAppLink>
           <Link href="/portfolio/" className="btn btn-line">
             See the work
@@ -56,7 +56,7 @@ export default function Home() {
       </Hero>
 
       <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <p className="eyebrow text-mute">Triple Frame</p>
           <div>
             <p className="lede">
@@ -129,10 +129,10 @@ export default function Home() {
           <div className="mt-12">
             <AreaLinks />
           </div>
-          <ul className="mt-6 flex flex-wrap gap-2">
+          <ul className="chips chips-scroll mt-6">
             {locations.map((l) => (
               <li key={l.slug}>
-                <Link href={locationPath(l)} className="btn btn-line-ink btn-sm">
+                <Link href={locationPath(l)} className="chip">
                   {l.name}
                 </Link>
               </li>
@@ -142,7 +142,7 @@ export default function Home() {
       </section>
 
       <section className="pb-[clamp(64px,9vw,136px)]">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-10 split">
           <SectionHead eyebrow="FAQ" title="Good to know" />
           <FaqList faqs={generalFaqs} />
         </div>

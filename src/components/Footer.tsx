@@ -7,7 +7,7 @@ import { InstagramIcon, WhatsAppIcon } from "./Icons";
 export function Footer() {
   return (
     <footer className="bg-ink text-white">
-      <div className="wrap grid gap-12 py-16 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+      <div className="wrap grid gap-12 py-16 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
         <div>
           <Image src="/mark-white.png" alt="Triple Frame logo" width={232} height={160} className="h-12 w-auto" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-mute">

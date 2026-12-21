@@ -36,7 +36,7 @@ export default function Locations() {
       <section className="section">
         <div className="wrap space-y-20">
           {areas.map((a) => (
-            <div key={a.id} className="grid gap-10 md:grid-cols-[1fr_2fr]">
+            <div key={a.id} className="grid gap-10 split">
               <div>
                 <h2 className="display text-4xl md:text-5xl">{a.name}</h2>
                 <Link href={areaPath(a)} className="link mt-5 inline-flex items-center gap-2 text-sm font-semibold">

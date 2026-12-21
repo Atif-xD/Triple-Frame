@@ -56,11 +56,11 @@ export function Hero({ slides, children }: { slides: Slide[]; children: React.Re
       ))}
       <div className="absolute inset-0 bg-black/45" aria-hidden="true" />
 
-      <div className="wrap relative pb-10 pt-32 md:pb-14">
+      <div className="wrap relative pb-7 pt-28 md:pb-14 md:pt-32">
         {children}
 
         {slides.length > 1 && (
-          <div className="mt-12 flex items-center justify-between gap-6 border-t border-white/25 pr-20 pt-5">
+          <div className="mt-9 flex items-center md:mt-12 justify-between gap-6 border-t border-white/25 pt-5 md:pr-20">
             <p className="eyebrow whitespace-nowrap" aria-live="polite">
               <span className="text-white/60 max-sm:hidden">Now showing · </span>
               {slides[i].label}

@@ -32,7 +32,7 @@ export default function FaqPage() {
         lede="Everything people ask before booking a photographer in Kuala Lumpur or Petaling Jaya."
       />
       <section className="section">
-        <div className="wrap grid gap-14 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-14 split">
           <h2 className="display text-4xl">Booking &amp; delivery</h2>
           <FaqList faqs={generalFaqs} />
           {services.map((s) => (

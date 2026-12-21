@@ -44,7 +44,7 @@ export function Header() {
           <span className="whitespace-nowrap text-[15px] font-extrabold uppercase tracking-[-0.02em]">Triple Frame</span>
         </Link>
 
-        <nav className="hidden items-center gap-8 md:flex" aria-label="Main">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Main">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} className="link text-[13px] font-medium">
               {n.label}
@@ -53,13 +53,13 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a href={wa()} target="_blank" rel="noopener" data-wa="header" aria-label="WhatsApp Triple Frame" className="btn btn-light btn-sm max-sm:w-[42px] max-sm:px-0">
+          <a href={wa()} target="_blank" rel="noopener" data-wa="header" className="btn btn-light btn-sm max-md:hidden">
             <WhatsAppIcon className="size-4" />
-            <span className="max-sm:hidden">WhatsApp</span>
+            <span>WhatsApp</span>
           </a>
           <button
             type="button"
-            className="grid size-[42px] place-items-center md:hidden"
+            className="grid size-[42px] place-items-center lg:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
@@ -81,7 +81,7 @@ export function Header() {
       </div>
 
       {open && (
-        <nav className="wrap flex h-[calc(100dvh-68px)] flex-col justify-between bg-ink pb-10 pt-6 md:hidden" aria-label="Mobile">
+        <nav className="wrap flex h-[calc(100dvh-68px)] overflow-y-auto flex-col justify-between bg-ink pb-10 pt-6 lg:hidden" aria-label="Mobile">
           <ul>
             {nav.map((n) => (
               <li key={n.href} className="border-b border-rule-dark">

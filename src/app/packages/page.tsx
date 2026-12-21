@@ -69,7 +69,7 @@ export default function Packages() {
       </section>
 
       <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow="Add-ons" title="Make it yours" />
           <ul className="border-t border-ink">
             {addOns.map((a) => (
@@ -101,7 +101,7 @@ export default function Packages() {
       </section>
 
       <section className="section">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-10 split">
           <SectionHead eyebrow="FAQ" title="Package questions" />
           <FaqList faqs={faqs} />
         </div>

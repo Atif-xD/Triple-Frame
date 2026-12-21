@@ -31,9 +31,10 @@ export default function Portfolio() {
         ]}
         title="Portfolio"
         lede="A look across everything Triple Frame shoots in Kuala Lumpur and Petaling Jaya."
+        chips
       >
         {services.map((s) => (
-          <a key={s.id} href={`#${s.id}`} className="btn btn-line btn-sm">
+          <a key={s.id} href={`#${s.id}`} className="chip chip-dark">
             {s.name}
           </a>
         ))}
@@ -42,7 +43,7 @@ export default function Portfolio() {
       {services.map((s) => (
         <section key={s.id} id={s.id} className="scroll-mt-20 pt-[clamp(56px,7vw,104px)] last-of-type:pb-[clamp(64px,9vw,136px)]">
           <div className="wrap">
-            <div className="mb-8 flex items-end justify-between gap-6 border-t border-ink pt-6">
+            <div className="mb-8 flex flex-col gap-3 border-t border-ink pt-6 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
               <h2 className="display text-[clamp(2rem,5vw,3.75rem)]">{s.name}</h2>
               <Link href={servicePath(s)} className="link inline-flex shrink-0 items-center gap-2 text-sm font-semibold">
                 {s.keyword} KL <Arrow />

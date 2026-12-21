@@ -9,10 +9,13 @@ type Props = {
   image?: Img;
   imageAlt?: string;
   children?: React.ReactNode;
+  /** Render children as a row of small chips instead of full buttons. */
+  chips?: boolean;
 };
 
 /** Dark top band used by every inner page. */
-export function PageHero({ crumbs, title, lede, image, imageAlt = "", children }: Props) {
+export function PageHero({ crumbs, title, lede, image, imageAlt = "", children, chips = false }: Props) {
+  const actions = chips ? "chips chips-scroll mt-9" : "actions mt-8 md:mt-9";
   return (
     <section className="relative overflow-hidden bg-ink text-white">
       {image && (
@@ -21,7 +24,7 @@ export function PageHero({ crumbs, title, lede, image, imageAlt = "", children }
           <div className="absolute inset-0 bg-black/60" aria-hidden="true" />
         </>
       )}
-      <div className={`wrap relative pt-36 ${image ? "pb-16 md:pb-24 md:pt-56" : "pb-14 md:pb-20 md:pt-44"}`}>
+      <div className={`wrap relative pt-28 ${image ? "pb-12 md:pb-24 md:pt-56" : "pb-12 md:pb-20 md:pt-44"}`}>
         <nav aria-label="Breadcrumb" className="eyebrow text-white/60">
           <ol className="flex flex-wrap gap-x-2">
             {crumbs.map(([name, href], i) => (
@@ -44,7 +47,7 @@ export function PageHero({ crumbs, title, lede, image, imageAlt = "", children }
         </nav>
         <h1 className="display mt-6 max-w-5xl text-[clamp(2.5rem,7vw,6rem)]">{title}</h1>
         {lede && <p className="mt-8 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">{lede}</p>}
-        {children && <div className="mt-9 flex flex-wrap gap-3">{children}</div>}
+        {children && <div className={actions}>{children}</div>}
       </div>
     </section>
   );

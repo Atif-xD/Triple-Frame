@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { WhatsAppIcon } from "@/components/Icons";
+import { MobileBar } from "@/components/MobileBar";
 import { JsonLd } from "@/components/JsonLd";
 import { businessLd, websiteLd } from "@/lib/schema";
 import { site, SITE_URL, wa } from "@/lib/site";
@@ -33,7 +34,7 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { themeColor: "#0a0a0a", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#0a0a0a", width: "device-width", initialScale: 1, viewportFit: "cover" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -49,10 +50,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           rel="noopener"
           data-wa="floating"
           aria-label="Chat with Triple Frame on WhatsApp"
-          className="fixed bottom-5 right-5 z-40 grid size-14 place-items-center rounded-full border border-white/30 bg-ink text-white transition-transform active:scale-95"
+          className="fixed bottom-5 right-5 z-40 hidden size-14 place-items-center rounded-full border border-white/30 bg-ink text-white transition-transform active:scale-95 md:grid"
         >
           <WhatsAppIcon className="size-6" />
         </a>
+        <MobileBar />
       </body>
     </html>
   );

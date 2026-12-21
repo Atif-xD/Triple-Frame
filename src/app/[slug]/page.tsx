@@ -97,7 +97,7 @@ function ServicePage({ id }: { id: string }) {
       </PageHero>
 
       <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow={s.name} title="What’s covered" />
           <ul className="border-t border-ink">
             {s.covered.map((c, i) => (
@@ -138,7 +138,7 @@ function ServicePage({ id }: { id: string }) {
       </section>
 
       <section className="pb-[clamp(64px,9vw,136px)]">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-10 split">
           <SectionHead eyebrow="FAQ" title={`${s.name} questions`} />
           <FaqList faqs={faqs} />
         </div>
@@ -193,17 +193,17 @@ function AreaPage({ id }: { id: string }) {
       </PageHero>
 
       <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow={`Across ${a.short}`} title="Where we shoot" />
           <div>
             <p className="lede">
               Triple Frame shoots anywhere in {a.name}, at offices, hotels, halls, restaurants, homes and outdoor
               locations.
             </p>
-            <ul className="mt-10 flex flex-wrap gap-2">
+            <ul className="chips mt-10">
               {locationsIn(a.id).map((l) => (
                 <li key={l.slug}>
-                  <Link href={locationPath(l)} className="btn btn-line-ink btn-sm">
+                  <Link href={locationPath(l)} className="chip">
                     {l.name}
                   </Link>
                 </li>
@@ -214,7 +214,7 @@ function AreaPage({ id }: { id: string }) {
       </section>
 
       <section className="pb-[clamp(64px,9vw,136px)]">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow="Services" title={`In ${a.name}`} />
           <ul className="border-t border-ink">
             {services.map((s) => (
@@ -241,7 +241,7 @@ function AreaPage({ id }: { id: string }) {
       </section>
 
       <section className="section">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-10 split">
           <SectionHead eyebrow="FAQ" title={`${a.short} questions`} />
           <FaqList faqs={faqs} />
         </div>
@@ -302,7 +302,7 @@ function LocationPage({ slug }: { slug: string }) {
       </PageHero>
 
       <section className="section">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow={`${l.name}, ${city.name}`} title="Where we shoot" />
           <div>
             <p className="lede">
@@ -322,7 +322,7 @@ function LocationPage({ slug }: { slug: string }) {
       </section>
 
       <section className="pb-[clamp(64px,9vw,136px)]">
-        <div className="wrap grid gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-12 split">
           <SectionHead eyebrow="Most booked here" title={`${l.name} photography`} />
           <ul className="border-t border-ink">
             {local.map((s) => (
@@ -349,7 +349,7 @@ function LocationPage({ slug }: { slug: string }) {
       </section>
 
       <section className="section">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid gap-10 split">
           <SectionHead eyebrow="FAQ" title={`${l.name} questions`} />
           <FaqList faqs={faqs} />
         </div>
@@ -358,10 +358,10 @@ function LocationPage({ slug }: { slug: string }) {
       <section className="pb-[clamp(64px,9vw,136px)]">
         <div className="wrap">
           <SectionHead eyebrow={`Also in ${city.name}`} title="Nearby areas" />
-          <ul className="mt-10 flex flex-wrap gap-2">
+          <ul className="chips mt-10">
             {nearby.map((n) => (
               <li key={n.slug}>
-                <Link href={locationPath(n)} className="btn btn-line-ink btn-sm">
+                <Link href={locationPath(n)} className="chip">
                   {n.name}
                 </Link>
               </li>

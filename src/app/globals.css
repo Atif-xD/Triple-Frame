@@ -23,6 +23,12 @@ body {
   font-feature-settings: "ss01", "cv11";
 }
 
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom));
+  }
+}
+
 ::selection {
   background: #0a0a0a;
   color: #fff;
@@ -124,6 +130,90 @@ body {
 }
 .link {
   transition: opacity 0.2s ease;
+}
+
+/* Two-column section: heading left, content right (desktop only) */
+@media (min-width: 1024px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .split h2.display {
+    font-size: clamp(2rem, 3.6vw, 3.5rem);
+  }
+}
+
+/* Button groups: full-width, equal buttons on phones */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+@media (max-width: 639px) {
+  .btn {
+    height: 50px;
+    padding: 0 22px;
+  }
+  .btn-sm {
+    height: 40px;
+    padding: 0 16px;
+  }
+  .actions {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .actions > .btn {
+    width: 100%;
+  }
+}
+
+/* Small pill links (locations, portfolio filters) */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid #0a0a0a;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.chip-dark {
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #fff;
+}
+@media (hover: hover) {
+  .chip:hover {
+    background: #0a0a0a;
+    color: #fff;
+  }
+  .chip-dark:hover {
+    background: #fff;
+    color: #0a0a0a;
+    border-color: #fff;
+  }
+}
+@media (max-width: 639px) {
+  /* one swipeable row instead of a wall of pills */
+  .chips-scroll {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * clamp(20px, 4vw, 56px));
+    padding-inline: clamp(20px, 4vw, 56px);
+  }
+  .chips-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  .chips-scroll > * {
+    flex: none;
+  }
 }
 
 /* Horizontal deck */

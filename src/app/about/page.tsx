@@ -41,7 +41,7 @@ export default function About() {
       />
 
       <section className="section">
-        <div className="wrap grid items-start gap-12 md:grid-cols-[1fr_2fr]">
+        <div className="wrap grid items-start gap-12 split">
           <Image src="/mark-black.png" alt="Triple Frame logo" width={232} height={160} className="h-24 w-auto" />
           <div>
             <p className="lede">

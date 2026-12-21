@@ -77,13 +77,13 @@ export function ServiceDeck({ exclude }: { exclude?: string }) {
 
 export function PackageCards({ context }: { context?: string }) {
   return (
-    <div className="grid gap-px overflow-hidden rounded-2xl border border-rule-dark bg-rule-dark md:grid-cols-3">
+    <div className="grid gap-px overflow-hidden rounded-2xl border border-rule-dark bg-rule-dark lg:grid-cols-3">
       {packages.map((p, i) => (
-        <article key={p.id} className="flex flex-col bg-ink p-7 md:p-9">
+        <article key={p.id} className="flex flex-col bg-ink p-7 xl:p-9">
           <p className="eyebrow text-white/60">
             0{i + 1} · {p.hours}
           </p>
-          <h3 className="display mt-5 text-4xl md:text-5xl">{p.name}</h3>
+          <h3 className="display mt-5 text-4xl xl:text-5xl">{p.name}</h3>
           <p className="mt-4 text-sm leading-relaxed text-white/70">{p.bestFor}</p>
           <ul className="mt-7 flex-1 space-y-3 border-t border-rule-dark pt-7 text-sm">
             {p.includes.map((x) => (
@@ -217,7 +217,7 @@ export function Cta({ topic, title = "Check your date." }: { topic?: string; tit
             Tell us your date and venue in Kuala Lumpur or Petaling Jaya. You get availability and a rate on WhatsApp.
           </p>
         </div>
-        <WhatsAppLink topic={topic} className="btn btn-light">
+        <WhatsAppLink topic={topic} className="btn btn-light max-sm:w-full">
           Message on WhatsApp
         </WhatsAppLink>
       </div>
