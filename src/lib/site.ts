@@ -10,7 +10,7 @@ export const site = {
   phoneE164: "+60182107425",
   instagram: "https://www.instagram.com/tripleframe.my/",
   instagramHandle: "@tripleframe.my",
-  klAreas: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South"],
+  klAreas: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
   pjAreas: ["SS2", "Damansara Utama", "Bandar Utama", "Kelana Jaya", "Section 13", "Tropicana"],
 };
 

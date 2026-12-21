@@ -1,3 +1,4 @@
+import { locationPath, locations } from "@/data/locations";
 import { areaPath, areas, servicePath, services } from "@/data/services";
 import { abs, site } from "@/lib/site";
 
@@ -13,6 +14,9 @@ ${services.map((s) => `- [${s.keyword} in Kuala Lumpur](${abs(servicePath(s))}):
 
 ## Service area
 ${areas.map((a) => `- [Photographer in ${a.name}](${abs(areaPath(a))}): ${a.districts.join(", ")}`).join("\n")}
+
+## Neighbourhoods
+${locations.map((l) => `- [Photographer in ${l.name}](${abs(locationPath(l))})`).join("\n")}
 
 ## More
 - [Packages](${abs("/packages/")}): Essential (2 hours), Event (4 hours), Full Day (8 hours)

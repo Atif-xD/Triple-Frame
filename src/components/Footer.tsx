@@ -34,6 +34,7 @@ export function Footer() {
             {[
               ["/packages/", "Packages"],
               ["/portfolio/", "Portfolio"],
+              ["/locations/", "Locations"],
               ["/about/", "About"],
               ["/faq/", "FAQ"],
               ["/contact/", "Contact"],

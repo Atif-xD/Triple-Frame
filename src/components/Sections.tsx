@@ -26,7 +26,7 @@ export function SectionHead({
   dark?: boolean;
 }) {
   return (
-    <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+    <div className="flex flex-col gap-6 self-start md:flex-row md:items-end md:justify-between">
       <div>
         <p className={`eyebrow ${dark ? "text-white/60" : "text-mute"}`}>{eyebrow}</p>
         <h2 className="display mt-4 text-[clamp(2.25rem,5.6vw,4.5rem)]">{title}</h2>

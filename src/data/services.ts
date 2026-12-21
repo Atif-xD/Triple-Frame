@@ -261,11 +261,11 @@ export const areas: Area[] = [
     short: "KL",
     answer:
       "Triple Frame is a photographer and videographer in Kuala Lumpur covering corporate events, weddings, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
-    districts: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South"],
+    districts: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
     faqs: [
       {
         q: "Which parts of Kuala Lumpur do you cover?",
-        a: "All of Kuala Lumpur, including KLCC, Bukit Bintang, Bangsar, Mont Kiara, Cheras, Kepong, Sri Hartamas and Bangsar South.",
+        a: "All of Kuala Lumpur, including KLCC, Bukit Bintang, Bangsar, Mont Kiara, Cheras, Kepong, Sri Hartamas, Bangsar South, TTDI and Damansara Heights.",
       },
       {
         q: "Do you travel outside KL?",

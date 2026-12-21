@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { AreaLinks, Cta, Delivery, FaqList, PackageCards, SectionHead, ServiceDeck, Steps } from "@/components/Sections";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { generalFaqs, imagesFor, services } from "@/data/services";
+import { locationPath, locations } from "@/data/locations";
 import { heroPoster, heroVideo } from "@/data/media";
 import { meta } from "@/lib/meta";
 import { faqLd, pageLd } from "@/lib/schema";
@@ -128,6 +129,15 @@ export default function Home() {
           <div className="mt-12">
             <AreaLinks />
           </div>
+          <ul className="mt-6 flex flex-wrap gap-2">
+            {locations.map((l) => (
+              <li key={l.slug}>
+                <Link href={locationPath(l)} className="btn btn-line-ink btn-sm">
+                  {l.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
