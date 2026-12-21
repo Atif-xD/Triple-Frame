@@ -1,6 +1,5 @@
 # Triple Frame
 
-
 Next.js (App Router) site for Triple Frame, a photographer and videographer in Kuala Lumpur and Petaling Jaya.
 
 ## Run
