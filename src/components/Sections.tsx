@@ -189,17 +189,28 @@ export function Gallery({ images, alt }: { images: Img[]; alt: string }) {
 }
 
 export function AreaLinks() {
+  const cards = [
+    ...areas.map((a) => ({ id: a.id, href: areaPath(a), name: a.name, list: a.districts })),
+    {
+      id: "mont-kiara",
+      href: "/photographer-mont-kiara/",
+      name: "Mont Kiara",
+      list: ["1 Mont Kiara", "163 Retail Park", "Plaza Mont Kiara", "Publika", "Solaris Dutamas", "Sri Hartamas"],
+    },
+  ];
+  const order = ["kuala-lumpur", "mont-kiara", "petaling-jaya", "selangor"];
+  cards.sort((x, y) => order.indexOf(x.id) - order.indexOf(y.id));
   return (
     <div className="grid gap-px overflow-hidden rounded-2xl border border-rule bg-rule md:grid-cols-2">
-      {areas.map((a) => (
-        <Link key={a.id} href={areaPath(a)} className="group bg-paper p-7 transition-colors hover:bg-fog md:p-10">
-          <div className="flex items-start justify-between">
+      {cards.map((a) => (
+        <Link key={a.id} href={a.href} className="group bg-paper p-7 transition-colors hover:bg-fog md:p-10">
+          <div className="flex items-start justify-between gap-4">
             <h3 className="display text-4xl md:text-5xl">{a.name}</h3>
-            <span className="grid size-9 place-items-center rounded-full border border-ink">
+            <span className="grid size-9 shrink-0 place-items-center rounded-full border border-ink">
               <Arrow />
             </span>
           </div>
-          <p className="mt-6 text-sm leading-relaxed text-neutral-600">{a.districts.join(" · ")}</p>
+          <p className="mt-6 text-sm leading-relaxed text-neutral-600">{a.list.join(" · ")}</p>
         </Link>
       ))}
     </div>
@@ -214,7 +225,7 @@ export function Cta({ topic, title = "Check your date." }: { topic?: string; tit
           <p className="eyebrow text-white/60">Booking takes one message</p>
           <h2 className="display mt-4 text-[clamp(3rem,9vw,8rem)]">{title}</h2>
           <p className="mt-6 max-w-md text-white/70">
-            Tell us your date and venue in Kuala Lumpur or Petaling Jaya. You get availability and a rate on WhatsApp.
+            Tell us your date and venue in Kuala Lumpur or Selangor. You get availability and a rate on WhatsApp.
           </p>
         </div>
         <WhatsAppLink topic={topic} className="btn btn-light max-sm:w-full">

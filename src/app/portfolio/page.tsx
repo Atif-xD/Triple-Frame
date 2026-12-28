@@ -9,7 +9,7 @@ import { crumbsLd, pageLd } from "@/lib/schema";
 
 const title = "Photography Portfolio – Kuala Lumpur | Triple Frame";
 const description =
-  "Browse the Triple Frame portfolio: corporate events, weddings, birthdays, real estate, automotive, F&B, concert and sports photography in Kuala Lumpur and Petaling Jaya.";
+  "Browse the Triple Frame portfolio: corporate events, birthdays, real estate, automotive, F&B, concert and sports photography in Kuala Lumpur and Selangor.";
 export const metadata = meta({ title, description, path: "/portfolio/" });
 
 export default function Portfolio() {
@@ -30,7 +30,7 @@ export default function Portfolio() {
           ["Portfolio", "/portfolio/"],
         ]}
         title="Portfolio"
-        lede="A look across everything Triple Frame shoots in Kuala Lumpur and Petaling Jaya."
+        lede="A look across everything Triple Frame shoots in Kuala Lumpur and Selangor."
         chips
       >
         {services.map((s) => (

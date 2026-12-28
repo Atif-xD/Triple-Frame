@@ -362,32 +362,5 @@
       "w": 2000,
       "h": 1085
     }
-  ],
-  "wedding": [
-    {
-      "src": "/img/wedding/1.webp",
-      "w": 1248,
-      "h": 832
-    },
-    {
-      "src": "/img/wedding/2.webp",
-      "w": 1248,
-      "h": 832
-    },
-    {
-      "src": "/img/wedding/3.webp",
-      "w": 1248,
-      "h": 832
-    },
-    {
-      "src": "/img/wedding/4.webp",
-      "w": 1248,
-      "h": 832
-    },
-    {
-      "src": "/img/wedding/5.webp",
-      "w": 1248,
-      "h": 832
-    }
   ]
 }

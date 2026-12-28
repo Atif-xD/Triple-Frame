@@ -8,9 +8,9 @@ import { areaPath, areas } from "@/data/services";
 import { meta } from "@/lib/meta";
 import { crumbsLd, pageLd } from "@/lib/schema";
 
-const title = "Areas We Cover in KL & Petaling Jaya | Triple Frame";
+const title = "Areas We Cover in KL & Selangor | Triple Frame";
 const description =
-  "Triple Frame photographs across Kuala Lumpur and Petaling Jaya: Mont Kiara, Bangsar, KLCC, Bukit Bintang, Cheras, TTDI, SS2, Damansara, Bandar Utama, Tropicana and more.";
+  "Triple Frame photographs across Kuala Lumpur and Selangor: Mont Kiara, Bangsar, KLCC, Bukit Bintang, Petaling Jaya, Subang Jaya, Shah Alam, Klang, Puchong, Cyberjaya, Kajang and more.";
 export const metadata = meta({ title, description, path: "/locations/" });
 
 export default function Locations() {
@@ -31,7 +31,7 @@ export default function Locations() {
           ["Locations", "/locations/"],
         ]}
         title="Areas we cover"
-        lede="A photographer and videographer for every neighbourhood in Kuala Lumpur and Petaling Jaya. Pick yours."
+        lede="A photographer and videographer for every neighbourhood in Kuala Lumpur and Selangor. Pick yours."
       />
       <section className="section">
         <div className="wrap space-y-20">

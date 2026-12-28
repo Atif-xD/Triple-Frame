@@ -7,16 +7,16 @@ import { crumbsLd, pageLd } from "@/lib/schema";
 
 const title = "About Triple Frame | KL Photographer & Videographer";
 const description =
-  "Triple Frame is a freelance photographer and videographer based in Kuala Lumpur, built around corporate events and flexible enough for weddings, birthdays, property, cars, food, concerts and sports.";
+  "Triple Frame is a freelance photographer and videographer based in Kuala Lumpur, built around corporate events and flexible enough for birthdays, property, cars, food, concerts and sports.";
 export const metadata = meta({ title, description, path: "/about/" });
 
 const reasons = [
   [
     "Built for events",
-    "Corporate events are the focus, with the flexibility to cover weddings, birthdays, property, cars, food, concerts and sports.",
+    "Corporate events are the focus, with the flexibility to cover birthdays, property, cars, food, concerts and sports.",
   ],
   ["Your choice of speed", "Get photos instantly on the day, or edited and retouched within 24 hours."],
-  ["Local to KL & PJ", "One WhatsApp message to book anywhere in Kuala Lumpur and Petaling Jaya."],
+  ["Local to KL & Selangor", "One WhatsApp message to book anywhere in Kuala Lumpur and Selangor."],
 ];
 
 export default function About() {
@@ -37,7 +37,7 @@ export default function About() {
           ["About", "/about/"],
         ]}
         title="About Triple Frame"
-        lede="A freelance photographer and videographer in Kuala Lumpur, working across KL and Petaling Jaya."
+        lede="A freelance photographer and videographer in Kuala Lumpur, working across KL and Selangor."
       />
 
       <section className="section">
@@ -46,7 +46,7 @@ export default function About() {
           <div>
             <p className="lede">
               Triple Frame photographs and films the things people in KL actually need covered: the conference, the
-              launch, the wedding dinner, the new menu, the listing, the match. Booking is one WhatsApp message, and the
+              launch, the birthday, the new menu, the listing, the match. Booking is one WhatsApp message, and the
               photos arrive either on the day or edited within 24 hours.
             </p>
             <ul className="mt-14 border-t border-ink">
@@ -72,7 +72,7 @@ export default function About() {
 
       <section className="section">
         <div className="wrap">
-          <SectionHead eyebrow="Areas we cover" title="Local to KL & PJ" />
+          <SectionHead eyebrow="Areas we cover" title="Local to KL & Selangor" />
           <div className="mt-12">
             <AreaLinks />
           </div>

@@ -4,13 +4,13 @@ export const site = {
   name: "Triple Frame",
   tagline: "Photographer & videographer in Kuala Lumpur",
   description:
-    "Triple Frame is a freelance photographer and videographer in Kuala Lumpur and Petaling Jaya. Corporate events, weddings, birthdays, real estate, automotive, F&B, concerts and sports. Instant or 24-hour delivery.",
-  whatsapp: "60182107425",
-  phone: "+60 18-210 7425",
-  phoneE164: "+60182107425",
+    "Triple Frame is a freelance photographer and videographer in Kuala Lumpur and Selangor. Corporate events, birthdays, real estate, automotive, F&B, concerts and sports. Instant or 24-hour delivery.",
+  whatsapp: "601169839067",
+  phone: "+60 11-6983 9067",
+  phoneE164: "+601169839067",
   instagram: "https://www.instagram.com/tripleframe.my/",
   instagramHandle: "@tripleframe.my",
-  klAreas: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
+  klAreas: ["Mont Kiara", "KLCC", "Bukit Bintang", "Bangsar", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
   pjAreas: ["SS2", "Damansara Utama", "Bandar Utama", "Kelana Jaya", "Section 13", "Tropicana"],
 };
 

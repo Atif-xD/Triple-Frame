@@ -9,7 +9,7 @@ import { site, wa } from "@/lib/site";
 
 const title = "Contact Triple Frame | Book a Photographer in KL";
 const description =
-  "Book a photographer or videographer in Kuala Lumpur and Petaling Jaya. Message Triple Frame on WhatsApp at +60 18-210 7425 with your date, venue and event type.";
+  "Book a photographer or videographer in Kuala Lumpur and Selangor. Message Triple Frame on WhatsApp at +60 11-6983 9067 with your date, venue and event type.";
 export const metadata = meta({ title, description, path: "/contact/" });
 
 export default function Contact() {
@@ -53,7 +53,7 @@ export default function Contact() {
               <circle cx="12" cy="9.5" r="2.5" />
             </svg>
             <h2 className="eyebrow mt-8 text-mute">Service area</h2>
-            <p className="mt-2 text-2xl font-bold tracking-[-0.03em]">Kuala Lumpur &amp; Petaling Jaya</p>
+            <p className="mt-2 text-2xl font-bold tracking-[-0.03em]">Kuala Lumpur &amp; Selangor</p>
           </div>
         </div>
       </section>

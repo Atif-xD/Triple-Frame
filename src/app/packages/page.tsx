@@ -9,13 +9,13 @@ import { abs, SITE_URL } from "@/lib/site";
 
 const title = "Photography Packages in Kuala Lumpur | Triple Frame";
 const description =
-  "Photography packages in Kuala Lumpur and Petaling Jaya: Essential (2 hours), Event (4 hours) and Full Day (8 hours), with instant or 24-hour delivery. Rates on WhatsApp.";
+  "Photography packages in Kuala Lumpur and Selangor: Essential (2 hours), Event (4 hours) and Full Day (8 hours), with instant or 24-hour delivery. Rates on WhatsApp.";
 export const metadata = meta({ title, description, path: "/packages/" });
 
 const faqs = [
   {
     q: "Which photography package do I need?",
-    a: "Essential (up to 2 hours) suits birthdays, ROM and small shoots. Event (up to 4 hours) suits most corporate events, dinners and receptions. Full Day (up to 8 hours) suits weddings, full-day conferences and tournaments.",
+    a: "Essential (up to 2 hours) suits birthdays and small shoots. Event (up to 4 hours) suits most corporate events and dinners. Full Day (up to 8 hours) suits full-day conferences and tournaments.",
   },
   {
     q: "Can I add video to a package?",
@@ -42,7 +42,7 @@ export default function Packages() {
               "@type": "Offer",
               name: `${p.name} package – ${p.hours.toLowerCase()}`,
               description: p.bestFor,
-              areaServed: ["Kuala Lumpur", "Petaling Jaya"],
+              areaServed: ["Kuala Lumpur", "Selangor", "Petaling Jaya"],
               seller: { "@id": `${SITE_URL}/#business` },
             })),
           },
@@ -55,7 +55,7 @@ export default function Packages() {
           ["Packages", "/packages/"],
         ]}
         title="Photography packages"
-        lede="Three ways to book Triple Frame in Kuala Lumpur and Petaling Jaya. Choose the hours, tell us the date, and the rate comes back on WhatsApp."
+        lede="Three ways to book Triple Frame in Kuala Lumpur and Selangor. Choose the hours, tell us the date, and the rate comes back on WhatsApp."
       >
         <WhatsAppLink topic="a photography package" className="btn btn-light">
           Get a rate on WhatsApp

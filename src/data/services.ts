@@ -29,7 +29,7 @@ export const services: Service[] = [
     keyword: "Corporate Event Photographer",
     blurb: "Conferences, launches, dinners and award nights.",
     answer:
-      "Triple Frame is a corporate event photographer in Kuala Lumpur and Petaling Jaya covering conferences, seminars, product launches, gala dinners and award nights, with instant or 24-hour photo delivery.",
+      "Triple Frame is a corporate event photographer in Kuala Lumpur and Selangor covering conferences, seminars, product launches, gala dinners and award nights, with instant or 24-hour photo delivery.",
     covered: [
       "Conferences, seminars and AGMs",
       "Product launches and press events",
@@ -50,41 +50,13 @@ export const services: Service[] = [
     cover: 2,
   },
   {
-    id: "wedding",
-    slug: "wedding-photographer-kl",
-    name: "Weddings",
-    keyword: "Wedding Photographer",
-    blurb: "Nikah, ROM, tea ceremonies and receptions.",
-    answer:
-      "Triple Frame is a wedding photographer and videographer in Kuala Lumpur and Petaling Jaya covering akad nikah and solemnisations, ROM, tea ceremonies, receptions and wedding dinners, with edited photos delivered within 24 hours.",
-    covered: [
-      "Akad nikah, solemnisation and ROM",
-      "Tea ceremonies and family portraits",
-      "Receptions, sanding and wedding dinners",
-      "Couple portraits on the day",
-      "Highlight video on request",
-    ],
-    faqs: [
-      {
-        q: "Do you cover both the ceremony and the reception?",
-        a: "Yes. Coverage can run from the ceremony through to the reception or dinner. Share your itinerary on WhatsApp and the hours are planned around it.",
-      },
-      {
-        q: "Can we get a few wedding photos on the same day?",
-        a: "Yes. Instant delivery sends unedited photos on the day, and the edited set follows within 24 hours.",
-      },
-    ],
-    cover: 1,
-    video: true,
-  },
-  {
     id: "birthday",
     slug: "birthday-photographer-kl",
     name: "Birthdays",
     keyword: "Birthday Photographer",
     blurb: "Candid, joyful party photography for all ages.",
     answer:
-      "Triple Frame photographs birthday parties and milestone celebrations in Kuala Lumpur and Petaling Jaya, from kids’ parties to 70th birthdays, at homes, restaurants, halls and hotels.",
+      "Triple Frame photographs birthday parties and milestone celebrations in Kuala Lumpur and Selangor, from kids’ parties to 70th birthdays, at homes, restaurants, halls and hotels.",
     covered: [
       "Kids’ parties and milestone birthdays",
       "Cake cutting and speeches",
@@ -95,7 +67,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do you cover birthdays at home?",
-        a: "Yes. Triple Frame shoots at homes, restaurants, halls and hotels anywhere in KL and Petaling Jaya.",
+        a: "Yes. Triple Frame shoots at homes, restaurants, halls and hotels anywhere in KL and Selangor.",
       },
       {
         q: "Can birthday photos be edited?",
@@ -111,7 +83,7 @@ export const services: Service[] = [
     keyword: "Real Estate Photographer",
     blurb: "Bright, sharp interiors that make listings stand out.",
     answer:
-      "Triple Frame offers real estate photography in Kuala Lumpur and Petaling Jaya for condos, landed homes, offices and retail spaces, with colour-corrected, listing-ready photos.",
+      "Triple Frame offers real estate photography in Kuala Lumpur and Selangor for condos, landed homes, offices and retail spaces, with colour-corrected, listing-ready photos.",
     covered: [
       "Condos, landed homes and offices",
       "Wide, level interior shots",
@@ -126,7 +98,7 @@ export const services: Service[] = [
       },
       {
         q: "Which KL areas do you cover for property shoots?",
-        a: "All of Kuala Lumpur and Petaling Jaya, including KLCC, Bangsar, Mont Kiara and Damansara.",
+        a: "All of Kuala Lumpur and Selangor, including KLCC, Bangsar, Mont Kiara and Damansara.",
       },
     ],
     cover: 3,
@@ -138,7 +110,7 @@ export const services: Service[] = [
     keyword: "Automotive Photographer",
     blurb: "Photo and video for cars, bikes and dealerships.",
     answer:
-      "Triple Frame provides automotive photo and video in Kuala Lumpur and Petaling Jaya for dealerships, owners, car clubs and brands, including short clips for Instagram and TikTok.",
+      "Triple Frame provides automotive photo and video in Kuala Lumpur and Selangor for dealerships, owners, car clubs and brands, including short clips for Instagram and TikTok.",
     covered: [
       "Static and location shoots",
       "Rolling and motion shots",
@@ -150,7 +122,7 @@ export const services: Service[] = [
       { q: "Do you shoot video of cars?", a: "Yes. Triple Frame can supply short vertical clips alongside photos." },
       {
         q: "Where do automotive shoots happen?",
-        a: "At your chosen KL or PJ location, such as rooftop car parks or scenic roads.",
+        a: "At your chosen KL or Selangor location, such as rooftop car parks or scenic roads.",
       },
     ],
     cover: 4,
@@ -163,7 +135,7 @@ export const services: Service[] = [
     keyword: "F&B Photographer",
     blurb: "Menus, dishes and drinks that make people hungry.",
     answer:
-      "Triple Frame shoots food and beverage photo and video in Kuala Lumpur and Petaling Jaya for restaurants, cafés, bars and food brands, including menu and delivery-app photos.",
+      "Triple Frame shoots food and beverage photo and video in Kuala Lumpur and Selangor for restaurants, cafés, bars and food brands, including menu and delivery-app photos.",
     covered: [
       "Menu and delivery-app photos",
       "Short food videos and reels",
@@ -178,7 +150,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you shoot inside my restaurant?",
-        a: "Yes, on location in KL or PJ with available light and portable lighting.",
+        a: "Yes, on location in KL or Selangor with available light and portable lighting.",
       },
     ],
     cover: 2,
@@ -191,7 +163,7 @@ export const services: Service[] = [
     keyword: "Concert Photographer",
     blurb: "Live energy captured in photo and video.",
     answer:
-      "Triple Frame covers concerts and live music in Kuala Lumpur and Petaling Jaya with photo and video for artists, promoters and venues, with fast delivery.",
+      "Triple Frame covers concerts and live music in Kuala Lumpur and Selangor with photo and video for artists, promoters and venues, with fast delivery.",
     covered: [
       "Live performance photography",
       "Crowd and atmosphere shots",
@@ -206,7 +178,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you work with promoters and bands?",
-        a: "Yes, for events of any size across KL and Petaling Jaya.",
+        a: "Yes, for events of any size across KL and Selangor.",
       },
     ],
     cover: 1,
@@ -219,7 +191,7 @@ export const services: Service[] = [
     keyword: "Sports Photographer",
     blurb: "Action, tournaments and team moments, captured sharp.",
     answer:
-      "Triple Frame is a sports photographer in Kuala Lumpur and Petaling Jaya covering matches, tournaments, school and corporate sports days and athlete portraits, with photo and video and instant or 24-hour delivery.",
+      "Triple Frame is a sports photographer in Kuala Lumpur and Selangor covering matches, tournaments, school and corporate sports days and athlete portraits, with photo and video and instant or 24-hour delivery.",
     covered: [
       "Matches and tournaments",
       "School and corporate sports days",
@@ -230,7 +202,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Can you cover tournaments and league matches?",
-        a: "Yes. Triple Frame covers team sports, racket sports and running events across KL and PJ. Share the schedule on WhatsApp.",
+        a: "Yes. Triple Frame covers team sports, racket sports and running events across KL and Selangor. Share the schedule on WhatsApp.",
       },
       { q: "Do you shoot sports video?", a: "Yes. Highlight clips can be supplied alongside photos." },
     ],
@@ -260,16 +232,16 @@ export const areas: Area[] = [
     name: "Kuala Lumpur",
     short: "KL",
     answer:
-      "Triple Frame is a photographer and videographer in Kuala Lumpur covering corporate events, weddings, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
-    districts: ["KLCC", "Bukit Bintang", "Bangsar", "Mont Kiara", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
+      "Triple Frame is a photographer and videographer in Kuala Lumpur covering corporate events, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
+    districts: ["Mont Kiara", "KLCC", "Bukit Bintang", "Bangsar", "Cheras", "Kepong", "Sri Hartamas", "Bangsar South", "TTDI", "Damansara Heights"],
     faqs: [
       {
         q: "Which parts of Kuala Lumpur do you cover?",
-        a: "All of Kuala Lumpur, including KLCC, Bukit Bintang, Bangsar, Mont Kiara, Cheras, Kepong, Sri Hartamas, Bangsar South, TTDI and Damansara Heights.",
+        a: "All of Kuala Lumpur, including Mont Kiara, KLCC, Bukit Bintang, Bangsar, Cheras, Kepong, Sri Hartamas, Bangsar South, TTDI and Damansara Heights.",
       },
       {
         q: "Do you travel outside KL?",
-        a: "Triple Frame focuses on Kuala Lumpur and Petaling Jaya. Message on WhatsApp for other locations.",
+        a: "Yes. Triple Frame also covers Selangor, including Petaling Jaya, Subang Jaya, Shah Alam and Klang.",
       },
     ],
   },
@@ -279,7 +251,7 @@ export const areas: Area[] = [
     name: "Petaling Jaya",
     short: "PJ",
     answer:
-      "Triple Frame is a photographer and videographer in Petaling Jaya covering corporate events, weddings, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
+      "Triple Frame is a photographer and videographer in Petaling Jaya covering corporate events, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
     districts: ["SS2", "Damansara Utama", "Bandar Utama", "Kelana Jaya", "Section 13", "Tropicana"],
     faqs: [
       {
@@ -289,6 +261,25 @@ export const areas: Area[] = [
       {
         q: "Can you cover both KL and PJ in one booking?",
         a: "Yes. Message on WhatsApp with your locations and times.",
+      },
+    ],
+  },
+  {
+    id: "selangor",
+    slug: "photographer-selangor",
+    name: "Selangor",
+    short: "Selangor",
+    answer:
+      "Triple Frame is a photographer and videographer covering all of Selangor, from Subang Jaya, Shah Alam and Klang to Cyberjaya, Kajang and Rawang, for corporate events, birthdays, real estate, automotive, F&B, concerts and sports, with instant or 24-hour delivery.",
+    districts: ["Subang Jaya", "Shah Alam", "Klang", "Puchong", "Cyberjaya", "Kajang", "Bangi", "Ampang", "Rawang", "Sepang"],
+    faqs: [
+      {
+        q: "Which parts of Selangor do you cover?",
+        a: "All of it. Most bookings are in Petaling Jaya, Subang Jaya, Shah Alam, Puchong, Klang and Cyberjaya, and Triple Frame also travels to Sepang, Kuala Selangor, Sekinchan and Kuala Kubu Bharu.",
+      },
+      {
+        q: "Do you travel to outer Selangor for a shoot?",
+        a: "Yes. Send the venue and date on WhatsApp and you will get availability and a rate for that location.",
       },
     ],
   },
@@ -311,7 +302,7 @@ export const packages: Package[] = [
     name: "Essential",
     hours: "Up to 2 hours",
     price: null,
-    bestFor: "Birthdays, ROM, small launches, a single property or menu shoot.",
+    bestFor: "Birthdays, small launches, a single property or menu shoot.",
     includes: [
       "One photographer, one location",
       "Instant unedited photos on the day",
@@ -324,7 +315,7 @@ export const packages: Package[] = [
     name: "Event",
     hours: "Up to 4 hours",
     price: null,
-    bestFor: "Conferences, gala dinners, receptions, concerts and match days.",
+    bestFor: "Conferences, gala dinners, concerts and match days.",
     includes: [
       "Coverage planned around your run sheet",
       "Instant unedited photos on the day",
@@ -337,9 +328,9 @@ export const packages: Package[] = [
     name: "Full Day",
     hours: "Up to 8 hours",
     price: null,
-    bestFor: "Full-day conferences, weddings, tournaments and multi-venue shoots.",
+    bestFor: "Full-day conferences, tournaments and multi-venue shoots.",
     includes: [
-      "Coverage across KL and PJ venues",
+      "Coverage across KL and Selangor venues",
       "Instant unedited photos on the day",
       "Colour-adjusted photos in 24 hours",
       "Retouching on request",
@@ -358,10 +349,13 @@ export const generalFaqs: Faq[] = [
     q: "How fast will I get my photos?",
     a: "Two options: instant delivery of unedited photos on the day, or 24-hour delivery of colour-adjusted photos, with retouching and Photoshop work on request.",
   },
-  { q: "Which areas does Triple Frame cover?", a: "All of Kuala Lumpur and Petaling Jaya." },
+  {
+    q: "Which areas does Triple Frame cover?",
+    a: "All of Kuala Lumpur, including Mont Kiara, Bangsar and KLCC, and all of Selangor, from Petaling Jaya and Subang Jaya to Shah Alam and Klang.",
+  },
   {
     q: "How do I book Triple Frame?",
-    a: "Tap any WhatsApp button or message +60 18-210 7425 with your date, location and event type.",
+    a: "Tap any WhatsApp button or message +60 11-6983 9067 with your date, location and event type.",
   },
   {
     q: "How much does a photographer in KL cost?",

@@ -13,7 +13,7 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"], display: "sw
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: `Photographer in Kuala Lumpur & PJ | ${site.name}`, template: `%s | ${site.name}` },
+  title: { default: `Photographer in Kuala Lumpur & Selangor | ${site.name}`, template: `%s | ${site.name}` },
   description: site.description,
   applicationName: site.name,
   authors: [{ name: site.name }],

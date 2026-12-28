@@ -29,7 +29,7 @@ export default function FaqPage() {
           ["FAQ", "/faq/"],
         ]}
         title="Questions, answered"
-        lede="Everything people ask before booking a photographer in Kuala Lumpur or Petaling Jaya."
+        lede="Everything people ask before booking a photographer in Kuala Lumpur or Selangor."
       />
       <section className="section">
         <div className="wrap grid gap-14 split">

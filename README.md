@@ -33,3 +33,8 @@ Each package in `src/data/services.ts` has `price: null`, which shows "Rate sent
 ## Going live
 
 Set `NEXT_PUBLIC_SITE_URL` to the final domain (defaults to `https://tripleframe.my`). It drives canonicals, the sitemap, robots.txt and schema. Then submit `/sitemap.xml` in Google Search Console and create a Google Business Profile (service-area business: KL & PJ).
+
+## Deploying (Cloudflare)
+
+`npm run deploy` builds the static site into `out/` and uploads it with Wrangler (`wrangler.jsonc`).
+After adding photos with `scripts/images.mjs`, run `node scripts/variants.mjs` to make the smaller sizes.

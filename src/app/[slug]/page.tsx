@@ -67,7 +67,7 @@ function ServicePage({ id }: { id: string }) {
       <JsonLd
         graph={[
           pageLd(path, h1, s.answer),
-          serviceLd(path, `${s.keyword} in Kuala Lumpur and Petaling Jaya`, s.keyword, s.answer),
+          serviceLd(path, `${s.keyword} in Kuala Lumpur and Selangor`, s.keyword, s.answer),
           crumbsLd([
             ["Home", "/"],
             ["Services", "/services/"],
@@ -260,7 +260,14 @@ function LocationPage({ slug }: { slug: string }) {
   const description = `${l.name} photographer and videographer. ${l.intro}`;
   const local = l.services.map((id) => services.find((s) => s.id === id)).filter((s) => s !== undefined);
   const faqs = [...l.faqs, ...generalFaqs.slice(0, 3)];
-  const nearby = locationsIn(l.area).filter((x) => x.slug !== l.slug);
+  const siblings = locationsIn(l.area);
+  const at = siblings.findIndex((x) => x.slug === l.slug);
+  const nearby = siblings
+    .map((x, i) => ({ x, d: Math.abs(i - at) }))
+    .filter((n) => n.d > 0)
+    .sort((m, n) => m.d - n.d)
+    .slice(0, 10)
+    .map((n) => n.x);
   const cover = local[0] ? coverFor(local[0]) : imagesFor("corporate")[0];
 
   return (

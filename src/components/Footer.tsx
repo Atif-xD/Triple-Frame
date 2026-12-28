@@ -11,7 +11,7 @@ export function Footer() {
         <div>
           <Image src="/mark-white.png" alt="Triple Frame logo" width={232} height={160} className="h-12 w-auto" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed text-mute">
-            Freelance photographer and videographer serving Kuala Lumpur and Petaling Jaya.
+            Freelance photographer and videographer serving Kuala Lumpur and Selangor.
           </p>
         </div>
 
@@ -45,6 +45,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/photographer-mont-kiara/" className="link">
+                Photographer in Mont Kiara
+              </Link>
+            </li>
             {areas.map((a) => (
               <li key={a.id}>
                 <Link href={areaPath(a)} className="link">
@@ -77,7 +82,7 @@ export function Footer() {
       <div className="border-t border-rule-dark">
         <div className="wrap flex flex-col gap-2 py-6 text-xs text-mute sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} Triple Frame. Kuala Lumpur, Malaysia.</p>
-          <p>Photography and videography in KL &amp; PJ</p>
+          <p>Photography and videography in KL &amp; Selangor</p>
         </div>
       </div>
     </footer>

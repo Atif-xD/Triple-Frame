@@ -10,7 +10,7 @@ import { crumbsLd, pageLd } from "@/lib/schema";
 
 const title = "Photography Services in Kuala Lumpur | Triple Frame";
 const description =
-  "Photography and videography services in Kuala Lumpur and Petaling Jaya: corporate events, weddings, birthdays, real estate, automotive, F&B, concerts and sports.";
+  "Photography and videography services in Kuala Lumpur and Selangor: corporate events, birthdays, real estate, automotive, F&B, concerts and sports.";
 export const metadata = meta({ title, description, path: "/services/" });
 
 export default function Services() {
@@ -31,7 +31,7 @@ export default function Services() {
           ["Services", "/services/"],
         ]}
         title="Photography services in Kuala Lumpur"
-        lede="Photo and video for events, brands and spaces across KL and Petaling Jaya. Pick a speciality to see what’s covered."
+        lede="Photo and video for events, brands and spaces across KL and Selangor. Pick a speciality to see what’s covered."
       />
       <section className="section">
         <div className="wrap grid gap-x-4 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">

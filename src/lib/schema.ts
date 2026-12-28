@@ -22,6 +22,7 @@ export const businessLd = () => ({
   areaServed: [
     { "@type": "City", name: "Kuala Lumpur" },
     { "@type": "City", name: "Petaling Jaya" },
+    { "@type": "State", name: "Selangor" },
   ],
   knowsAbout: services.map((s) => s.keyword),
   contactPoint: {
@@ -68,7 +69,7 @@ export const serviceLd = (path: string, name: string, serviceType: string, descr
   description,
   url: abs(path),
   provider: { "@id": BUSINESS_ID },
-  areaServed: ["Kuala Lumpur", "Petaling Jaya"],
+  areaServed: ["Kuala Lumpur", "Selangor", "Petaling Jaya"],
 });
 
 export const crumbsLd = (items: [string, string][]) => ({

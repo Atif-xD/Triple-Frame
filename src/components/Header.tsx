@@ -91,7 +91,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <p className="eyebrow text-mute">Kuala Lumpur · Petaling Jaya</p>
+          <p className="eyebrow text-mute">Kuala Lumpur · Mont Kiara · Selangor</p>
         </nav>
       )}
     </header>
